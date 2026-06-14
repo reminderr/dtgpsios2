@@ -2,3 +2,4 @@ node_modules/
 plugins/
 .idea/
 *.log
+*.jks
